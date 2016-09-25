@@ -1,7 +1,7 @@
 Here is our simple program from the initial example:
 
 
-```
+```c++
 #include <iostream>
 
 using namespace std;
