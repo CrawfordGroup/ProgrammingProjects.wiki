@@ -23,7 +23,7 @@ If you are new to programming, one way to approach this tutorial is to read thro
  - Project #3: The Hartree-Fock self-consistent field (SCF) procedure.
  - Project #4: The second-order Moller-Plesset perturbation (MP2) energy.
  - Project #5: The coupled cluster singles and doubles (CCSD) energy.
- - Project #6: A perturbative tripples correction to CCSD [CCSD(T)].
+ - Project #6: A perturbative triples correction to CCSD [CCSD(T)].
  - Project #7: Connecting your code to PSI4.
  - Project #8: DIIS extrapolation for the SCF procedure.
  - Project #9: Using symmetry in the SCF procedure.
