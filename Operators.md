@@ -34,7 +34,7 @@ Note: this list is not exhaustive and some symbols have multiple operator defini
 | Operator | Action | Example |
 |--- |--- | ---|
 | && | And | ` (a == b) && (b == c) ` |
-| || | or | ` (a == b ) || (b == c) ` |
+| \|\| | or | ` (a == b ) || (b == c) ` |
 | ! | not| ` !( a==b )` | 
 
  
