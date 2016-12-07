@@ -60,7 +60,7 @@ void junk(int *i)
 }
 ```
 This code gives a slightly different output:
-```shell
+```
 in main, i=1
 in junk, i=2
 in main, i=2
@@ -98,7 +98,7 @@ void junk(void)
 }
 ```
 This gives exactly the same output as before, even though “i” is handled very differently:
-```shell
+```
 in main, i=1
 in junk, i=2
 in main, i=2
