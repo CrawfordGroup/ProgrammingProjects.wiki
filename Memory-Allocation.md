@@ -45,7 +45,7 @@ How do we access the other elements of the array using this notation? We can tak
 ```c++
 cout << "The z-value of the second atom is: " << *(zvals+1) << endl;  // Same as zvals[1]
 ```
-The notation “zvals+1” refers to the memory address of the next element in the array, which we dereference with the “*” operator. 1) Hence, we could print all the elements of the array using the bracket notation:
+The notation “zvals+1” refers to the memory address of the next element in the array, which we dereference with the “*” operator (This notation works because the integers in the array occupy consecutive memory locations). Hence, we could print all the elements of the array using the bracket notation:
 ```c++
 for(i=0; i < 10; i++)
   cout << "Z-value of atom " << i << " is " << zvals[i] << endl;
@@ -57,7 +57,7 @@ for(i=0; i < 10; i++)
 ```
 
 ## new[] and delete[]
-There are two ways to allocate memory for things like arrays: statically or dynamically.2) 
+There are two ways to allocate memory for things like arrays: statically or dynamically. In fact, there are two types of memory available to your program: the “stack” and the “heap”. The former is used for all data, instructions, etc. allocated at compile-time (static); the latter is for memory allocated at run time (dynamic). 
 
 Static allocation means that the memory is allocated when the program is compiled (aptly named "compile-time"), as in cases when one uses syntax like:
 ```c++
@@ -77,7 +77,7 @@ int *zvals = (int *) malloc(10 * sizeof(int));
 ...
 free(zvals);
 ```
-In these examples, we explicitly declare the variable zvals to be a pointer-to-int, but until we assign it a value, it's meaningless. The new[] operator takes the data type (in this case, “int”) and the number of elements needed and returns a pointer. The malloc() function takes as an argument the number of bytes needed and returns a pointer to the allocated memory.3)4) The “(int *)” syntax to the left of malloc() is called a “cast”; it converts the value returned by malloc() (called a “pointer-to-void” or “void *”) into a pointer-to-int, to match the declared type of zvals. Note also the use of stdlib.h, which provides the necessary declaration of malloc().
+In these examples, we explicitly declare the variable zvals to be a pointer-to-int, but until we assign it a value, it's meaningless. The new[] operator takes the data type (in this case, “int”) and the number of elements needed and returns a pointer. The malloc() function takes as an argument the number of bytes needed and returns a pointer to the allocated memory. The sizeof() function returns the number of bytes associated with a given data type (See the section on [data types](https://github.com/CrawfordGroup/ProgrammingProjects/wiki/Data-Types-and-Variables) for more information). (Note: Technically, the malloc() function takes as an argument a value of type “size_t”, which can generally be thought of as a “byte”). The “(int *)” syntax to the left of malloc() is called a “cast”; it converts the value returned by malloc() (called a “pointer-to-void” or “void *”) into a pointer-to-int, to match the declared type of zvals. Note also the use of stdlib.h, which provides the necessary declaration of malloc().
 
 If the call to new[] or malloc() is successful, we may then access the elements of zvals using the usual syntax: zvals[0], zvals[1], etc.
 
@@ -96,7 +96,7 @@ As with arrays, C++ provides syntax to declare matrices and higher-dimensional s
 ```c++
 int geom[10][3];
 ```
-With the above syntax, the matrix “geom” would be allocated at compile-time (statically) using 30 consecutive integers in memory stored “row-wise” or in “row-major” ordering (i.e., the first three elements in memory would constitute row 0, the next three row 1, etc.).5) We access the elements of the matrix using the usual bracket notation, e.g. “geom[6][2]” would yield the value on the 7th row and 3rd column of the matrix.
+With the above syntax, the matrix “geom” would be allocated at compile-time (statically) using 30 consecutive integers in memory stored “row-wise” or in “row-major” ordering (i.e., the first three elements in memory would constitute row 0, the next three row 1, etc. Note that the Fortran programming language stores matrices “column-wise”, such that consecutive memory locations follow along the matrix columns). We access the elements of the matrix using the usual bracket notation, e.g. “geom[6][2]” would yield the value on the 7th row and 3rd column of the matrix.
 
 An equivalent way to achieve the above using dynamic memory allocation is to declare geom as a “pointer-to-pointer-to-int”:
 ```c++
