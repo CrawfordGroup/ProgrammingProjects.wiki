@@ -17,5 +17,6 @@ which provides declarations for functions like printf() that will be described b
 ## File Streams
 In C++-based I/O, writing to or reading from files involves special objects called "streams" of type "ifstream" (input stream) or "ofstream" (output stream). Three special C++ streams are:
 
+------------------------|---------------------
 **Content from cell 1** | Content from cell 2
 Content in the first column | Content in the second column
