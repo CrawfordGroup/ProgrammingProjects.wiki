@@ -22,15 +22,22 @@ In C++-based I/O, writing to or reading from files involves special objects call
 
 <table>
   <tr>
-    <td><b>data</b></td>
-    <td>path to data files to supply the data that will be passed into templates.</td>
+    <td><b>cin</b></td>
+    <td>Stream for input to a program. This can be keyboard input or input from a "<" redirect, for example.</td>
   </tr>
   <tr>
-    <td>engine</td>
-    <td>engine to be used for processing templates. Handlebars is the default.</td>
+    <td><b>cin</b></td>
+    <td>Stream for output from a program. This can be to the screen or output from a ">" redirect, for example.</td>
   </tr>
   <tr>
-    <td>ext</td>
-    <td>extension to be used for dest files.</td>
+    <td><b>cerr</b></td>
+    <td>Stream for error or diagnostic information.</td>
   </tr>
 </table>
+
+In C-style I/O, the corresponding streams "stdin", "stdout", and "stderr" are of the type "FILE *".
+
+A nice Wikipedia page on standard streams [exists](https://en.wikipedia.org/wiki/Standard_streams)
+
+## Opening and Closing File Streams
+### C++ Style
