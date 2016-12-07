@@ -32,7 +32,7 @@ double power(double a, int n)
 The function power() calculates the value of (base)^(exponent), and is defined explicitly in the code segment following main(). The function takes two arguments, a double and an int (in that order), and it returns a double, which main() prints to stdout. Some points to note:
 
 * Above the code for main() we find the “declaration” of the power() function, including the types of its arguments and return value. This declaration is necessary so that the compiler can make sure that the use of power() remains consistent throughout the code. (Think of the compiler as reading the source code blindly from top to bottom.)
-* Note that the names of the variables passed to power() by main() do not match (a and n vs. base and exponent). This is an example of variable scope.
+* Note that the names of the variables passed to power() by main() do not match (a and n vs. base and exponent). This is an example of [variable scope](https://github.com/CrawfordGroup/ProgrammingProjects/wiki/Variable-Scope-and-Reference-Types).
 * The cout.precision(12) directive tells the output stream to include 12 significant figures when printing the numerical value.
 
 ## Functions in Difference Source-Code Files
