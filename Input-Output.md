@@ -22,7 +22,7 @@ In C++-based I/O, writing to or reading from files involves special objects call
 
 <table>
   <tr>
-    <td>data</td>
+    <td>**data**</td>
     <td>path to data files to supply the data that will be passed into templates.</td>
   </tr>
   <tr>
