@@ -27,7 +27,7 @@ void junk(int i)
 }
 ```
 If we compile this code and run it, we obtain the following output:
-```shell
+```
 in main, i=1
 in junk, i=2
 in main, i=1
