@@ -4,12 +4,12 @@ This tutorial is intended to touch on many, but certainly not all, of the fundam
 If you are new to programming, one way to approach this tutorial is to read through the subsections of "The Fundamentals" list first, then proceed with Project #1, using the earlier material as a reference. If you are already experienced with programming, you may be able to start immediately with Project #1. If you already have experience with electronic structure theory programs, then you may be ready for the Hartee-Fock programming project or even more advanced topics. 
 
 # The Fundamentals (Updated: 29 August 2014)
- - An initial example
- - What is a "Compilation" 
- - Code Comments 
- - Data Types and Variables
- - Operators
- - Control Statements 
+ - [An Initial Example](https://github.com/CrawfordGroup/ProgrammingProjects/wiki/An-Initial-Example)
+ - [What is a "Compilation"](https://github.com/CrawfordGroup/ProgrammingProjects/wiki/What-is-a-%22Compilation%22%3F) 
+ - [Code Comments](https://github.com/CrawfordGroup/ProgrammingProjects/wiki/Comments)
+ - [Data Types and Variables](https://github.com/CrawfordGroup/ProgrammingProjects/wiki/Data-Types-and-Variables)
+ - [Operators](https://github.com/CrawfordGroup/ProgrammingProjects/wiki/Operators)
+ - [Control Statements](https://github.com/CrawfordGroup/ProgrammingProjects/wiki/Control-Statements)
  - Input/Output
  - Functions 
  - Variable Scope and Reference Types
