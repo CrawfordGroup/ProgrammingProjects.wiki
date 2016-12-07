@@ -1,4 +1,4 @@
-A variable can be “local” (available only to the function the declared it) or “global” (available to all or some subset of functions in a program).
+A variable can be “local” (available only to the function that declared it) or “global” (available to all or some subset of functions in a program).
 
 ## Local Variables
 Here's a simple example:
