@@ -1,6 +1,6 @@
 There are several data types that are commonly used in C and C++ programs
 
-| Name | Data | Typical Size (bytes)|
+| Name | Data |Typical Size (bytes)|
 | :----- | :----- | :----- |
 | int | Integer| 4 |
 | char | Character| 1 |
