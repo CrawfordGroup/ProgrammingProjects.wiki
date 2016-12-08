@@ -1,4 +1,3 @@
-# Welcome to the Crawford Group!
 This is a simple variation of the common "Hello World" program. It is one of the simplest, yet complete, C++ programs:
 
 ```c++
