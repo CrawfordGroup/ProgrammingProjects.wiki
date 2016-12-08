@@ -1,6 +1,6 @@
 There are several types of operators available in C/C++:
 
-Note: this list is not exhaustive and some symbols have multiple operator definitions depending on the context. The `*` operator for example can be used for multiplication, or to de-reference a pointer. (Pointers/references will be covered later in the tutorial). 
+Note: this list is not exhaustive and some symbols have multiple operator definitions depending on the context, e.g. the `*` operator can be used for multiplication or to dereference a pointer. ([Pointers/references]() will be covered later in the tutorial). 
 
 ## Arithmetic Operators
 
