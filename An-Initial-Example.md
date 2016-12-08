@@ -3,12 +3,14 @@ This is a simple variation of the common "Hello World" program. It is one of the
 
 ```c++
 #include <iostream>
+
 using cout = std::cout;
 using endl = std::endl;
 
 int main(int argc, char *argv[])
 {
     cout << "Welcome to the Crawford Group!" endl;
+
     return 0;
 }
 ```
@@ -29,4 +31,4 @@ Welcome to the Crawford Group!
 $
 ```
 
-The lines that begin with `using …` allow you to use the functions `std::cout` and `std::endl` without appending `std::` to them every time. The signature `std::` indicates that these functions belong to the namespace called `std`. Namespaces allow you to have functions that may be called the same thing, without the confusing which one is to be used. Declaring `using cout = std::cout;` at the start of the program indicates to the complier that when we type `cout` we really mean `std::cout`. 
+The lines that begin with `using …` allow you to use the functions `std::cout` and `std::endl` without typing the prefix `std::` every time. The signature `std::` indicates that these functions belong to the namespace called `std`. Namespaces allow you to have functions that may be called the same thing, without the confusing which one is to be used. Declaring `using cout = std::cout;` at the start of the program indicates to the complier that when we type `cout` we really mean `std::cout`. 
