@@ -1,16 +1,15 @@
 Here is our simple program from the initial example:
-
-
 ```c++
 #include <iostream>
 
-using namespace std;
+using cout = std::cout;
+using endl = std::endl;
 
 int main(int argc, char *argv[])
 {
-  cout << "Welcome to the Crawford group!\n";
+    cout << "Welcome to the Crawford Group!" endl;
 
-  return 0;
+    return 0;
 }
 ```
 Building a program from a source-code file like the above works in two stages: 
@@ -23,4 +22,4 @@ Consider the simple program above as an illustration.  The code is intended only
 
 The program above consists of two parts:
   - The preamble, which refers to the *header file*, iostream.h (but called "iostream" in the code).  This header includes a *declaration* of objects like cout that tell the compiler about the object's fundamental characteristics. If you don't include a declaration of every function or object you use in a program, the compiler should complain.  (Try it!  Remove the "#include <iostream>" line and re-compile.)
-  - The `main()` function, which is the starting point for all programs.  Every C++language program must contain one -- and only one -- main().
+  - The `main()` function is the starting point for all programs.  Every C++language program must contain one - and only one - main().
