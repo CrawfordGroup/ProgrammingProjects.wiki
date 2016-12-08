@@ -5,8 +5,8 @@ There are several data types that are commonly used in C and C++ programs
 | int | Integer| 4 |
 | char | Character| 1 |
 | float | Floating-point number | 4|
-| double | Floating-point number with twice the precision of a float | 8 |
-| void | No Type (useful for defining functions with no return value) | N/A |
+| double | Float with twice the precision of a float | 8 |
+| void | No Type (useful for defining functions with no return) | N/A |
 
 Note: The size of data types can vary among computer systems, so you should never assume particular values. The sizes given in this table are only guidelines. Use the `sizeof()` function to determine the size of a type or variable inside your programs.
 
