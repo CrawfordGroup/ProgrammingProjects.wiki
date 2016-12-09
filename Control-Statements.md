@@ -11,7 +11,8 @@ An executable program consists of a series of statements/instructions that the c
 if(iter >= maxiter){
     cout<< " Number of iterations exceeded\n";
     exit(2);
-}else {
+}
+else {
     cout << "iter = " << iter << endl;
 }
 ```
@@ -55,7 +56,7 @@ while(iter < maxiter){
 }
 ```
 
-Note the values of `iter` and `maxiter` must be initialized outside the loop. Also note that if iter is not incremented inside the loop body this would result in a infinite loop, since the condition would always be true!
+Note the values of `iter` and `maxiter` must be initialized outside the loop. Also note that if `iter` is not incremented inside the loop body, this would result in a infinite loop because the condition would always be true!
 
 <table>
   <tr>
@@ -86,19 +87,19 @@ for(int i = 0; i < max; i++)
 }
 ```
 
-The for loop also has several c++ only variants involving what are called `iterators` and are very powerful when used in combination with the  Standard template library (stl) containers. 
+The for loop also has several C++ only variants involving what are called `iterators` and are very powerful when used in combination with the  Standard template library (stl) containers. 
 
 For loop using `std::vector<double>::iterator`
 ```c++
 #include <vector>
 std::vector<double> vec = {1.0,2.0,3.0,4.0};
 cout << " vec = { ";
-for(std::vector<double>::iterator it = vec.begin();
-  it != vec.end(); ++it){
+for(std::vector<double>::iterator it = vec.begin(); it != vec.end(); ++it) {
   cout << " " << *it <<" "; \\ it is a pointer to an element of the vector
-                            \\ we use the *operator to get the value pointed to by it
+                            \\ we use the * operator to get the value pointed to by "it"
 }
 cout << " }\n"; 
+
 ```
 Range based for loop. Here is a shorthand for the example above but we will capture the value rather 
 than a pointer by declaring the loop variable as a reference. 
@@ -106,8 +107,7 @@ than a pointer by declaring the loop variable as a reference.
 #include <vector>
 std::vector<double> vec = {1.0,2.0,3.0,4.0};
 cout << " vec = { ";
-for(double& val: vec}
-{
+for(double& val: vec} {
   cout << " " << val << " ";
 }
 cout << " }\n";
@@ -121,12 +121,11 @@ cout << " }\n";
 </table>
 
 ```c++
-for(int i = 0; i < max; i++)
-{ 
+for(int i = 0; i < max; i++) { 
    energy += 2.0; 
    cout << " iter = " << i << endl;
    if(energy > 10.0) break;
 }
 
 ```
-This for loop will when energy gets larger than 10.0 even if i is less than max!
+This for loop will exit when the energy variable gets larger than 10.0, even if i is less than max!
