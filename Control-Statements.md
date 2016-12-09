@@ -128,4 +128,4 @@ for(int i = 0; i < max; i++) {
 }
 
 ```
-This for loop will exit when the energy variable gets larger than 10.0, even if i is less than max!
+This for loop will exit when `energy` gets larger than 10.0, even if `i` is less than `max`!
