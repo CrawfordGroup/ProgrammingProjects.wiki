@@ -3,12 +3,12 @@ This is a simple variation of the common "Hello World" program. It is one of the
 ```c++
 #include <iostream>
 
-using cout = std::cout;
-using endl = std::endl;
+using std::cout;
+using std::endl;
 
 int main(int argc, char *argv[])
 {
-    cout << "Welcome to the Crawford Group!" endl;
+    cout << "Welcome to the Crawford Group!" << endl;
 
     return 0;
 }
