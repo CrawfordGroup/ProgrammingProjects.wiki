@@ -30,4 +30,4 @@ Welcome to the Crawford Group!
 $
 ```
 
-The lines that begin with `using …` in the source file allow you to use the functions `std::cout` and `std::endl` without typing the prefix `std::` every time. The signature `std::` indicates that these functions belong to the namespace called `std`. Namespaces allow you to have functions that may be called the same thing, without confusing which one is to be used. Declaring `using cout = std::cout;` at the start of the program indicates to the complier that when we type `cout` we really mean `std::cout`. 
+The lines that begin with `using …` in the source file allow you to use the functions `std::cout` and `std::endl` without typing the prefix `std::` every time. The signature `std::` indicates that these functions belong to the namespace called `std`. Namespaces allow you to have functions that may be called the same thing, without confusing which one is to be used. Declaring `using std::cout;` at the start of the program indicates to the complier that when we type `cout` we really mean `std::cout`. 
