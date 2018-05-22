@@ -88,6 +88,7 @@ In C, open the file with the fopen() function. After you're finished with the fi
   </tr>
 </table>
 For example:
+
 ```c
 #include <cstdio>
 FILE *my_input;
