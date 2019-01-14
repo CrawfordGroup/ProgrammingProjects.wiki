@@ -117,7 +117,7 @@ The output from the program is:
 1  5.00000  1.41500  0.97104
 1  5.00000 -1.41500  0.97104
 ```
-You can extend the class by adding your own definitions of the member functions rotate(), bond(), etc., which may be very useful for Project #1 (NEED TO ADD LINK).
+You can extend the class by adding your own definitions of the member functions rotate(), bond(), etc., which may be very useful for [Project #1](https://github.com/CrawfordGroup/ProgrammingProjects/tree/master/Project%2301).
 
 ## Constructor and Destructor Functions
 In the above molecule.cc example, we entered blank placeholders for the constructor [“Molecule()”] and destructor [“~Molecule()”]. Let's make them more useful. First, let's have the constructor take arguments as the number of atoms and the molecular charge:
